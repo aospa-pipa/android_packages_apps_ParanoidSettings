@@ -9,6 +9,16 @@
 
     <application>
 
+        <receiver
+            android:name="co.aospa.settings.wifi.tether.WifiTetherSessionDataUsageReceiver"
+            android:exported="true"
+            android:permission="android.permission.MAINLINE_NETWORK_STACK">
+            <intent-filter>
+                <action
+                    android:name="com.android.settings.action.WIFI_HOTSPOT_SESSION_STATE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
         <activity-alias
             android:name="RefreshRateSettings"
             android:label="@string/refresh_rate_title"

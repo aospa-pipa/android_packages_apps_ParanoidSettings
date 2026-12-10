@@ -220,5 +220,8 @@
     <string name="wifi_tether_connected_devices_empty">No devices connected</string>
     <string name="wifi_tether_connected_device_unknown_name">Unknown device</string>
     <string name="wifi_tether_connected_device_summary" translatable="false">%1$s \u2022 %2$s</string>
+    <string name="wifi_tether_session_data_usage_title">Data used this session</string>
+    <string name="wifi_tether_session_data_usage_summary">%1$s used since hotspot was turned on</string>
+    <string name="wifi_tether_session_data_usage_off">Turn on hotspot to start tracking</string>
 
 </resources>
